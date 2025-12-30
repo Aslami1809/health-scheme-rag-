@@ -1,15 +1,21 @@
 # app.py
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware  # ← ADD THIS
 from pydantic import BaseModel
 from rag_engine import query_rag
-from dotenv import load_dotenv
-import os
 
-load_dotenv()
+app = FastAPI(title="Health Scheme Eligibility Checker")
 
-app = FastAPI(title="Health Scheme Eligibility API")
+# ← ADD CORS MIDDLEWARE
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # Allows all domains (ok for public API)
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
-class EligibilityRequest(BaseModel):
+class RequestModel(BaseModel):
     name: str
     age: int
     gender: str
@@ -17,18 +23,9 @@ class EligibilityRequest(BaseModel):
     amount_in_rupees: int
 
 @app.post("/query")
-async def check_eligibility(request: EligibilityRequest):
+def check_eligibility(request: RequestModel):
     try:
-        user_query = (
-            f"Name: {request.name}, Age: {request.age}, Gender: {request.gender}, "
-            f"Procedure: {request.operation}, Cost: ₹{request.amount_in_rupees:,}"
-        )
-        summary = query_rag(user_query)
-        return {"summary": summary}
+        q = f"Name: {request.name}, Age: {request.age}, Procedure: {request.operation}, Cost: ₹{request.amount_in_rupees:,}"
+        return {"summary": query_rag(q)}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
-
-# Optional: for testing
-@app.get("/")
-def root():
-    return {"message": "Health Scheme Eligibility API is running!"}
