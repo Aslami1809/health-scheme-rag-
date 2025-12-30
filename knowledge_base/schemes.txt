@@ -1,0 +1,28 @@
+# Ayushman Bharat PM-JAY
+- Full Name: Pradhan Mantri Jan Arogya Yojana (PM-JAY)
+- Coverage: Up to ₹5,00,000 per family per year
+- Eligible Procedures: Heart surgery, cancer treatment, kidney transplant, knee replacement
+- Eligibility: Families listed in SECC 2011 database; no age/sex restriction
+- Required Documents: Aadhaar card, ration card, income proof
+- How to Apply: Visit empanelled hospital or e-Seva center; no application fee
+
+# Central Government Health Scheme (CGHS)
+- Coverage: Full coverage for many surgeries for central govt employees
+- Eligible Procedures: All major surgeries
+- Eligibility: Central govt employees, pensioners, and dependent family members
+- Required Documents: CGHS card, ID proof
+- How to Apply: Use CGHS card at empanelled hospitals
+
+# Tamil Nadu Kalaignar Health Scheme
+- Coverage: Up to ₹5,00,000 per family per year
+- Eligible Procedures: Heart, cancer, brain, liver surgeries
+- Eligibility: Residents of Tamil Nadu below poverty line
+- Required Documents: BPL card, Aadhaar, TN domicile proof
+- How to Apply: Government hospitals in Tamil Nadu
+
+# Employees' State Insurance (ESI)
+- Coverage: Medical benefits for employees earning < ₹21,000/month
+- Eligible Procedures: Hospitalization, surgery, maternity
+- Eligibility: Employees in factories/establishments with 10+ workers
+- Required Documents: ESI card, employer certificate
+- How to Apply: ESI hospitals
